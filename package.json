@@ -1,0 +1,1 @@
+{"description":"The One-Sentence Debugging Rule for make.fun: when the API says success but nothing changed, verify the side effect, not the status code.","main":"main.ts","name":"debugging-rule-b76110ed","private":true,"type":"module","version":"1.0.0"}
